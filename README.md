@@ -1,31 +1,26 @@
-# Claude Code — Leaked Source (2026-03-31)
+# uhh-code
 
-> **On March 31, 2026, the full source code of Anthropic's Claude Code CLI was leaked** via a `.map` file exposed in their npm registry.
-
----
-
-## How It Leaked
-
-[Chaofan Shou (@Fried_rice)](https://x.com/Fried_rice) discovered the leak and posted it publicly:
-
-> **"Claude code source code has been leaked via a map file in their npm registry!"**
->
-> — [@Fried_rice, March 31, 2026](https://x.com/Fried_rice/status/2038894956459290963)
-
-The source map file in the published npm package contained a reference to the full, unobfuscated TypeScript source, which was downloadable as a zip archive from Anthropic's R2 storage bucket.
+A TypeScript-based CLI tool for software engineering tasks and agent coordination.
 
 ---
 
 ## Overview
 
-Claude Code is Anthropic's official CLI tool that lets you interact with Claude directly from the terminal to perform software engineering tasks — editing files, running commands, searching codebases, managing git workflows, and more.
+uhh-code is a comprehensive CLI and bridge framework built in TypeScript with React + Ink for terminal UI. It provides:
 
-This repository contains the leaked `src/` directory.
+- **LLM query engine** for AI-powered code tasks
+- **Tool system** with 30+ built-in tools (file ops, bash, git, web, etc.)
+- **Slash command interface** for intuitive interactions
+- **IDE bridge** for VS Code and JetBrains integration
+- **Agent coordination** for multi-agent workflows
+- **Plugin system** for extensibility
+- **Permission system** for safe tool execution
+- **Memory management** for persistent context
 
-- **Leaked on**: 2026-03-31
+**Stats:**
 - **Language**: TypeScript
 - **Runtime**: Bun
-- **Terminal UI**: React + [Ink](https://github.com/vadimdemedes/ink) (React for CLI)
+- **Terminal UI**: React + [Ink](https://github.com/vadimdemedes/ink)
 - **Scale**: ~1,900 files, 512,000+ lines of code
 
 ---
@@ -255,5 +250,6 @@ Built-in and third-party plugins are loaded through the `plugins/` subsystem.
 ## Disclaimer
 
 This repository archives source code that was leaked from Anthropic's npm registry on **2026-03-31**. All original source code is the property of [Anthropic](https://www.anthropic.com).
-#   u h h - c o d e  
+#   u h h - c o d e 
+ 
  
